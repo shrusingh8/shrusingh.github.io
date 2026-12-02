@@ -8,13 +8,14 @@
     <meta property="og:title" content="Shru Singh">
     <meta property="og:description" content="Research at the edge of medicine and machine learning · NYU">
     <meta property="og:image" content="https://shrusingh8.github.io/shrusingh.github.io/me.jpg">
+    <meta name="theme-color" content="#07060a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="top wrap">
+    <header class="top">
         <a href="#" class="name"><img src="me.jpg" alt="">Shru Singh</a>
         <nav>
             <a href="mailto:ss17775@nyu.edu">Email ↗</a>
@@ -22,69 +23,107 @@
         </nav>
     </header>
 
+    <section class="hero">
+        <canvas id="tunnel" aria-hidden="true"></canvas>
+        <canvas id="dust" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+            <p class="kicker">NYU · Biology &amp; Computer Science · Class of 2027</p>
+            <h1>Shru Singh</h1>
+            <p class="tagline">Research at the edge of medicine and <em>machine learning.</em></p>
+            <ul class="build" aria-label="Summary">
+                <li>› compiling research profile</li>
+                <li>✓ 3 peer-reviewed publications</li>
+                <li>✓ 37 citations</li>
+                <li>✓ 3 labs · medical AI, genomics, cell biology</li>
+            </ul>
+        </div>
+        <span class="cue" aria-hidden="true">scroll</span>
+    </section>
+
     <main class="wrap">
-        <section class="hero">
-            <h1>Research at the edge of medicine and <em>machine learning.</em></h1>
-            <div class="intro">
-                <p>Honors Biology &amp; Computer Science at New York University, Class of 2027. I study how large language models are evaluated in medicine, and whether their benchmark scores reflect real clinical reasoning. In the lab, I work on genomic stability using nano-sequencing.</p>
-            </div>
+        <section class="fly intro">
+            <p>I study how large language models are evaluated in medicine, and whether their benchmark scores reflect real clinical reasoning. In the lab, I work on genomic stability using nano-sequencing.</p>
         </section>
 
-        <figure class="pull">
+        <figure class="fly pull">
             <blockquote>LLM accuracy on medical exam questions fell by <span>39.43%</span> once the answer choices were taken away.</blockquote>
             <figcaption>From <i>The pitfalls of multiple-choice questions in generative AI and medical education</i>, Scientific Reports, 2025</figcaption>
         </figure>
 
         <section>
-            <h2>Publications</h2>
-            <ol class="pubs">
-                <li>
-                    <span class="num">01</span>
-                    <div>
-                        <h3><a href="https://www.nature.com/articles/s41598-025-26036-7" target="_blank" rel="noopener">The Pitfalls of Multiple-Choice Questions in Generative AI and Medical Education</a></h3>
-                        <p class="meta"><i>Scientific Reports</i> 15, 42096 · 2025 · Cited by 34</p>
-                        <p class="authors"><b>Singh S</b>, Alyakin A, Alber DA, Stryker J, Tong APS, Sangwon K, Goff N, et al.</p>
+            <h2 class="fly">Publications <span>tap a card to flip</span></h2>
+            <div class="flips">
+                <article class="flip fly" tabindex="0" aria-label="Publication 1">
+                    <div class="flip-inner">
+                        <div class="face front">
+                            <span class="num">01</span>
+                            <p class="journal"><i>Scientific Reports</i> · 2025</p>
+                            <h3>The Pitfalls of Multiple-Choice Questions in Generative AI and Medical Education</h3>
+                            <span class="hint">↻</span>
+                        </div>
+                        <div class="face back">
+                            <p class="cites"><b>34</b> citations</p>
+                            <p>When exam questions were rewritten without answer choices, LLM accuracy fell 39.43%. Multiple-choice benchmarks can overstate clinical reasoning.</p>
+                            <p class="authors"><b>Singh S</b>, Alyakin A, Alber DA, Stryker J, Tong APS, Sangwon K, Goff N, et al.</p>
+                            <a href="https://www.nature.com/articles/s41598-025-26036-7" target="_blank" rel="noopener">Read the paper ↗</a>
+                        </div>
                     </div>
-                </li>
-                <li>
-                    <span class="num">02</span>
-                    <div>
-                        <h3><a href="https://journals.lww.com/neurosurgery/fulltext/9900/cns_obsidian__a_neurosurgical_vision_language.2166.aspx" target="_blank" rel="noopener">CNS-Obsidian: A Neurosurgical Vision-Language Model Built From Scientific Publications</a></h3>
-                        <p class="meta"><i>Neurosurgery</i> · 2026 · Cited by 3</p>
-                        <p class="authors">Alyakin A, Stryker J, Alber DA, Lee JV, Sangwon KL, Duderstadt B, …, <b>Singh S</b>, et al.</p>
+                </article>
+                <article class="flip fly" tabindex="0" aria-label="Publication 2">
+                    <div class="flip-inner">
+                        <div class="face front">
+                            <span class="num">02</span>
+                            <p class="journal"><i>Neurosurgery</i> · 2026</p>
+                            <h3>CNS-Obsidian: A Neurosurgical Vision-Language Model Built From Scientific Publications</h3>
+                            <span class="hint">↻</span>
+                        </div>
+                        <div class="face back">
+                            <p class="cites"><b>3</b> citations</p>
+                            <p>A neurosurgery-specific vision-language model trained on the scientific literature and compared against general-purpose AI.</p>
+                            <p class="authors">Alyakin A, Stryker J, Alber DA, Lee JV, Sangwon KL, Duderstadt B, …, <b>Singh S</b>, et al.</p>
+                            <a href="https://journals.lww.com/neurosurgery/fulltext/9900/cns_obsidian__a_neurosurgical_vision_language.2166.aspx" target="_blank" rel="noopener">Read the paper ↗</a>
+                        </div>
                     </div>
-                </li>
-                <li>
-                    <span class="num">03</span>
-                    <div>
-                        <h3>Automated Generation and Human Evaluation of Neurosurgical Board Examination Self-Assessment Questions</h3>
-                        <p class="meta"><i>Neurosurgery Practice</i> 7(4), e000275 · 2026</p>
-                        <p class="authors">Alyakin A, Stryker J, Alber DA, Lee JV, <b>Singh S</b>, Save A, Kurland D, et al.</p>
+                </article>
+                <article class="flip fly" tabindex="0" aria-label="Publication 3">
+                    <div class="flip-inner">
+                        <div class="face front">
+                            <span class="num">03</span>
+                            <p class="journal"><i>Neurosurgery Practice</i> · 2026</p>
+                            <h3>Automated Generation and Human Evaluation of Neurosurgical Board Examination Self-Assessment Questions</h3>
+                            <span class="hint">↻</span>
+                        </div>
+                        <div class="face back">
+                            <p class="cites"><i>Neurosurg Pract</i> 7(4), e000275</p>
+                            <p>Large multimodal models write board-style neurosurgery questions, and physicians evaluate them.</p>
+                            <p class="authors">Alyakin A, Stryker J, Alber DA, Lee JV, <b>Singh S</b>, Save A, Kurland D, et al.</p>
+                            <a href="https://scholar.google.com/citations?hl=en&amp;user=3Ewre4YAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+                        </div>
                     </div>
-                </li>
-            </ol>
+                </article>
+            </div>
         </section>
 
         <section>
-            <h2>Labs</h2>
-            <ul class="labs">
-                <li><h3>Oermann Lab</h3><p>NYU Langone Health · Medical AI. Clinical integration of AI models for diagnostic decision-making and medical education.</p><span>May 2024 – Present</span></li>
-                <li><h3>Hochwagen Lab</h3><p>NYU · Genomics. Nano-sequencing to identify genomic mutations and study long-term genomic stability.</p><span>Feb 2026 – Present</span></li>
-                <li><h3>Eichenberger Lab</h3><p>NYU · Cell biology. High-throughput screening of bacterial colonies to classify spore coat phenotypes.</p><span>Jan – Dec 2025</span></li>
+            <h2 class="fly">Labs</h2>
+            <ul class="rows">
+                <li class="fly"><h3>Oermann Lab</h3><p>NYU Langone Health · Medical AI. Clinical integration of AI models for diagnostic decision-making and medical education.</p><span>May 2024 – Present</span></li>
+                <li class="fly"><h3>Hochwagen Lab</h3><p>NYU · Genomics. Nano-sequencing to identify genomic mutations and study long-term genomic stability.</p><span>Feb 2026 – Present</span></li>
+                <li class="fly"><h3>Eichenberger Lab</h3><p>NYU · Cell biology. High-throughput screening of bacterial colonies to classify spore coat phenotypes.</p><span>Jan – Dec 2025</span></li>
             </ul>
         </section>
 
         <section>
-            <h2>Presentations</h2>
-            <ul class="talks">
-                <li><p>Automated Generation and Human Evaluation of Neurosurgical Board Examination and Self-Assessment Questions</p><span>Oral · Congress of Neurological Surgeons · Oct 2025</span></li>
-                <li><p>GRPO versus SFT: Optimizing Large Language Models for Neurosurgical Decision Support</p><span>Poster · Congress of Neurological Surgeons · Oct 2025</span></li>
-                <li><p>The Pitfalls of Multiple-Choice Questions in Generative AI and Medical Education</p><span>Poster · NYU Dean's Undergraduate Research Conference · May 2025</span></li>
+            <h2 class="fly">Presentations</h2>
+            <ul class="rows talks">
+                <li class="fly"><h3>Automated Generation and Human Evaluation of Neurosurgical Board Examination and Self-Assessment Questions</h3><span>Oral · Congress of Neurological Surgeons · Oct 2025</span></li>
+                <li class="fly"><h3>GRPO versus SFT: Optimizing Large Language Models for Neurosurgical Decision Support</h3><span>Poster · Congress of Neurological Surgeons · Oct 2025</span></li>
+                <li class="fly"><h3>The Pitfalls of Multiple-Choice Questions in Generative AI and Medical Education</h3><span>Poster · NYU Dean's Undergraduate Research Conference · May 2025</span></li>
             </ul>
         </section>
     </main>
 
-    <footer class="wrap">
+    <footer class="fly">
         <p class="label">Get in touch</p>
         <a class="mail" href="mailto:ss17775@nyu.edu">ss17775@nyu.edu</a>
         <nav>
@@ -94,5 +133,7 @@
         </nav>
         <p class="credit">© 2026 Shru Singh · New York</p>
     </footer>
+
+    <script src="main.js" defer></script>
 </body>
 </html>
